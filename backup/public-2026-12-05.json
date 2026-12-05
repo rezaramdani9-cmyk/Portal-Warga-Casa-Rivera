@@ -1,0 +1,245 @@
+{
+  "wa": "6281289097040",
+  "nama": "Casa Rivera",
+  "tentang": {
+    "teks": "\"Casa Rivera BKT adalah kawasan hunian mandiri yang harmonis dan dikelola secara gotong royong oleh lebih dari 78 Kepala Keluarga (KK). Portal digital ini hadir sebagai pusat informasi, wadah koordinasi, serta layanan internal untuk mempererat kebersamaan seluruh warga.\"",
+    "judul": "Tentang Kami",
+    "ukj": 46,
+    "ukt": 14,
+    "rata": "Tengah",
+    "pos": "Tengah",
+    "an": "Dari bawah",
+    "wj": "",
+    "wt": ""
+  },
+  "tata": {
+    "teks": "\"Pengelolaan kawasan dijalankan secara transparan, akuntabel, dan partisipatif oleh pengurus warga. Segala aturan lingkungan, agenda kegiatan, hingga struktur kepengurusan dapat diakses dengan mudah melalui portal ini demi kenyamanan bersama.\"",
+    "judul": "Tata Kelola",
+    "ukj": "Sangat besar",
+    "ukt": "Sedang",
+    "rata": "Tengah",
+    "pos": "Tengah",
+    "an": "Dari bawah"
+  },
+  "media": {
+    "teks": "\"Dokumentasi kegiatan warga, galeri kebersamaan, serta progres pemeliharaan fasilitas umum perumahan tersaji lengkap di sini untuk merawat transparansi dan keaktifan warga.\"",
+    "gambar": [
+      {
+        "src": "images/mw9zfs0f8yh.jpg",
+        "cap": "",
+        "t": 1794272366214,
+        "z": 156429
+      },
+      {
+        "src": "images/mwht2kkka90.jpg",
+        "cap": "silahturahmi dengan Rt dan ketua karang taruna tarumajaya",
+        "t": 1794745402061,
+        "z": 342795,
+        "d": 1794664051000
+      },
+      {
+        "src": "images/mwht2qat3gr.jpg",
+        "cap": "silahturahmi dengan Rt dan ketua karang taruna tarumajaya",
+        "t": 1794745409957,
+        "z": 207186,
+        "d": 1794662281000,
+        "ll": [
+          -6.1246,
+          106.9716
+        ]
+      },
+      {
+        "gd": "1xGPjP6-kr9WWKnfwQ_XmcjVvvIa6I8O7",
+        "cap": "kunjungan pengelola paguyuban ke TPPS Segaramakmur dan Kantor Desa Segaramakmur",
+        "t": 1796460826590,
+        "z": 299790,
+        "d": 1796460577000
+      },
+      {
+        "gd": "17o4dUgKJkCYoZM2DZQzNIOgPZMZaHxUq",
+        "cap": "kunjungan pengelola paguyuban ke TPPS Segaramakmur dan Kantor Desa Segaramakmur",
+        "t": 1796460832134,
+        "z": 214758,
+        "d": 1796460576000
+      },
+      {
+        "gd": "1sxgG1bl6RZhsKOVtRC_QHiqtWGP91_Su",
+        "cap": "silaturahim dan sosialisasi 5 desember 2026",
+        "t": 1796478836148,
+        "z": 226287,
+        "d": 1796478599000
+      },
+      {
+        "gd": "1dFEuSa6k7jV455OuhPx9XDySbO7fWfIk",
+        "cap": "silaturahim dan sosialisasi 5 desember 2026",
+        "t": 1796478844495,
+        "z": 178353,
+        "d": 1796478598000
+      },
+      {
+        "gd": "1N9mZcc_PoQogFBp5JqY-pEBGgC6wHATW",
+        "cap": "silaturahim dan sosialisasi 5 desember 2026",
+        "t": 1796478850251,
+        "z": 202152,
+        "d": 1796478597000
+      }
+    ],
+    "judul": "Ruang Media",
+    "ukj": "Sangat besar",
+    "ukt": "Sedang",
+    "rata": "Tengah",
+    "pos": "Tengah",
+    "an": "Dari bawah"
+  },
+  "produk": {
+    "teks": "Informasi fasilitas umum dan kerja sama dengan mitra untuk layanan kawasan.",
+    "gambar": [],
+    "judul": "Produk & Kemitraan",
+    "ukj": "Sangat besar",
+    "ukt": "Sedang",
+    "rata": "Tengah",
+    "pos": "Tengah",
+    "an": "Dari bawah"
+  },
+  "lapor": {
+    "teks": "\"Informasi fasilitas umum, layanan warga, serta ruang kerja sama strategis dengan mitra terpilih guna mendukung kemandirian dan kenyamanan lingkungan kawasan Casa Rivera BKT.\""
+  },
+  "kontak": {
+    "teks": "Sekretariat Warga\nAlamat\nRT.1/RW.21, Sagara Makmur, Kec. Tarumajaya, Kabupaten Bekasi, Jawa Barat 14150",
+    "judul": "Kontak Kami",
+    "ukj": "Sedang",
+    "ukt": "Sedang",
+    "rata": "Tengah",
+    "pos": "Tengah",
+    "an": "Dari bawah"
+  },
+  "tema": "Biru-hijau (bawaan)",
+  "logo": "images/logo-mvyu1h2ct5s.png",
+  "org": [
+    {
+      "id": "mw03je2la4i",
+      "jabatan": "Ketua Paguyuban",
+      "nama": "Sugiarto",
+      "induk": "",
+      "urut": 1
+    },
+    {
+      "id": "mw03k2qmcq4",
+      "jabatan": "Bendahara Paguyuban",
+      "nama": "Delvi",
+      "induk": "mw6idv1pqg5",
+      "urut": 2
+    },
+    {
+      "id": "mw03lop9lep",
+      "jabatan": "Team Teknologi Informasi",
+      "nama": "Reza R",
+      "induk": "mw6idv1pqg5",
+      "urut": 3
+    },
+    {
+      "id": "mw03n6ejagi",
+      "jabatan": "Team PKK",
+      "nama": "Nur kholifah",
+      "induk": "mw6idv1pqg5",
+      "urut": 4
+    },
+    {
+      "id": "mw03rh7kod1",
+      "jabatan": "Team Bidang Tata Kelola Fasilitas Umum",
+      "nama": "no name",
+      "induk": "mw6idv1pqg5",
+      "urut": 5
+    },
+    {
+      "id": "mw03s2rvtnf",
+      "jabatan": "Team Pos Keamanan",
+      "nama": "no name",
+      "induk": "mw6idv1pqg5",
+      "urut": 6
+    },
+    {
+      "id": "mw6gvgfenlk",
+      "jabatan": "Sekertaris",
+      "nama": "Fitri",
+      "induk": "mw03k2qmcq4",
+      "urut": 7
+    },
+    {
+      "id": "mw6idv1pqg5",
+      "jabatan": "Wakil Ketua",
+      "nama": "agung",
+      "induk": "mw03je2la4i",
+      "urut": 8
+    },
+    {
+      "id": "mw6j2mz1au5",
+      "jabatan": "Sekertaris II",
+      "nama": "Venni",
+      "induk": "mw03k2qmcq4",
+      "urut": 9
+    },
+    {
+      "id": "mwgjwfs4br7",
+      "jabatan": "Dewan pembina",
+      "nama": "noname",
+      "induk": "",
+      "urut": 10
+    },
+    {
+      "id": "mwgjxjxc5ug",
+      "jabatan": "bidang humas dan komunikasi",
+      "nama": "Irdwan Ramand",
+      "induk": "mw6idv1pqg5",
+      "urut": 11
+    },
+    {
+      "id": "mwhz23yzh2p",
+      "jabatan": "Anggota PKK 1",
+      "nama": "Eka Kurniasih",
+      "induk": "mw03n6ejagi",
+      "urut": 12
+    },
+    {
+      "id": "mwhz32kzb5w",
+      "jabatan": "Anggota PKK 2",
+      "nama": "noname",
+      "induk": "mw03n6ejagi",
+      "urut": 13
+    },
+    {
+      "id": "mwhz3og4j76",
+      "jabatan": "Anggota PKK 3",
+      "nama": "noname",
+      "induk": "mw03n6ejagi",
+      "urut": 14
+    },
+    {
+      "id": "mx8eehvclh2",
+      "jabatan": "bidang humas dan komunikasi",
+      "nama": "Pahala Raja S",
+      "induk": "mwgjxjxc5ug",
+      "urut": 15
+    }
+  ],
+  "struktur": {
+    "teks": "STRUKTUR PAGUYUBAN\nCASA RIVERA"
+  },
+  "hero": "images/hero-mw0alvywao9.jpg",
+  "nomor": [
+    {
+      "n": "Ketua",
+      "w": "6281289097040"
+    },
+    {
+      "n": "Wakil Ketua",
+      "w": "6282189313631"
+    },
+    {
+      "n": "Pengurus",
+      "w": "62819901606796288238367990"
+    }
+  ],
+  "wra": "6285920763604",
+  "grup": "https://chat.whatsapp.com/LYcrqsCnpVV30TnlujdAQe?s=sh&p=a&iam=2"
+}
